@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="420" viewBox="0 0 1360 420" role="img" aria-label="景文智核">
+<rect width="1360" height="420" rx="24" fill="#0b1628"/>
+<path d="M0 390H1360M780 0V420" stroke="#21334a"/>
+<circle cx="1250" cy="30" r="190" fill="#c4b5fd" opacity=".04"/>
+<g font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif">
+<rect x="54" y="54" width="7" height="24" rx="3" fill="#c4b5fd"/>
+<text x="76" y="73" font-size="17" font-weight="600" letter-spacing="3" fill="#c4b5fd">RETRIEVAL AUGMENTED GENERATION</text>
+<text x="54" y="172" font-size="58" font-weight="700" fill="#f2f6fd">景文智核</text>
+<text x="57" y="225" font-size="23" fill="#b9c9dd">让知识问答有来源，让原型可以复现</text>
+<path d="M57 272H735" stroke="#29415c"/>
+<text x="57" y="322" font-size="17" fill="#7f95b0">SHAAY191441990  /  BUILD · EXPLAIN · VERIFY</text>
+<rect x="820" y="115" width="220" height="100" rx="16" fill="#14243a" stroke="#29415c"/><text x="840" y="148" font-size="14" fill="#c4b5fd">01 / INGEST</text><text x="840" y="184" font-size="21" fill="#eef5ff">文档入库</text><rect x="1060" y="115" width="220" height="100" rx="16" fill="#14243a" stroke="#29415c"/><text x="1080" y="148" font-size="14" fill="#c4b5fd">02 / RETRIEVE</text><text x="1080" y="184" font-size="21" fill="#eef5ff">相关片段</text><rect x="820" y="235" width="220" height="100" rx="16" fill="#14243a" stroke="#29415c"/><text x="840" y="268" font-size="14" fill="#c4b5fd">03 / ANSWER</text><text x="840" y="304" font-size="21" fill="#eef5ff">可选生成</text><rect x="1060" y="235" width="220" height="100" rx="16" fill="#14243a" stroke="#29415c"/><text x="1080" y="268" font-size="14" fill="#c4b5fd">04 / EVIDENCE</text><text x="1080" y="304" font-size="21" fill="#eef5ff">来源证据</text>
+</g></svg>
